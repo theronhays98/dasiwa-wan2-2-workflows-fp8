@@ -4,7 +4,7 @@
 
 **DaSiWa Wan2.2 Workflows — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![DaSiWa Wan2.2 Workflows Screenshot](https://mintcdn.com/dripart/SIDaLac8vBogzwm7/images/tutorial/video/wan/wan2_2/wan_2.2_14b_i2v.jpg?w=2500&fit=max&auto=format&n=SIDaLac8vBogzwm7&q=85&s=9b3c4bf4352fb753e9878098452bfb39&v=293113)](./docs/INSTALL.md)
+[![DaSiWa Wan2.2 Workflows Screenshot](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg?v=293113)](./docs/INSTALL.md)
 
 [![DaSiWa Wan2.2 Workflows Setup Banner](./static/preview.svg)](./docs/INSTALL.md)
 
@@ -25,10 +25,6 @@
 - **Pre-Bundled CUDA 12.8 & Triton**: Ready-to-run Windows x64 environment for **DaSiWa Wan2.2 Workflows** with zero dependency conflicts.
 - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-compatible API endpoint.
 - **GGUF & FP8 Low-VRAM Quantization**: Optimized memory offloading for 8GB, 12GB, 16GB, and 24GB NVIDIA RTX GPUs.
-
-## Interface & In-Game Preview
-
-[![DaSiWa Wan2.2 Workflows Preview](https://mintcdn.com/dripart/SIDaLac8vBogzwm7/images/tutorial/video/wan/wan2_2/wan_2.2_5b_t2v.jpg?w=2500&fit=max&auto=format&n=SIDaLac8vBogzwm7&q=85&s=bff729d4a7943a3877a619933770601e&v=31134c)](./docs/INSTALL.md)
 
 ---
 
